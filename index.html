@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Flood Control Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="tag">AI CONSTRUCTION PROMPT GENERATOR</div>
+    <h1>🌊 AI Flood Control Builder</h1>
+    <p>Create a cinematic 20-second flood control construction video prompt for Google Flow.</p>
+    <div class="duration"><strong>20 SECONDS TOTAL</strong><span>2 scenes × 10 seconds</span></div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Project Settings</h2>
+      <div class="grid">
+        <label>Flood control project
+          <select id="project">
+            <option>Concrete river floodwall</option>
+            <option>Riverbank retaining wall</option>
+            <option>Flood channel improvement</option>
+            <option>Drainage and pumping station</option>
+            <option>Coastal flood barrier</option>
+          </select>
+        </label>
+        <label>Environment
+          <select id="environment">
+            <option>Wide tropical river in the Philippines</option>
+            <option>Urban river beside a busy city</option>
+            <option>Rural river surrounded by green fields</option>
+            <option>Coastal community near the sea</option>
+          </select>
+        </label>
+        <label>Visual style
+          <select id="style">
+            <option>Photorealistic 3D cinematic construction time-lapse</option>
+            <option>Ultra-realistic documentary construction footage</option>
+            <option>Detailed 3D architectural visualization</option>
+          </select>
+        </label>
+        <label>Video format
+          <select id="ratio">
+            <option>Vertical 9:16</option>
+            <option>Horizontal 16:9</option>
+            <option>Square 1:1</option>
+          </select>
+        </label>
+        <label>Camera movement
+          <select id="camera">
+            <option>Stable aerial drone view with smooth cinematic push-in</option>
+            <option>Fixed wide-angle construction-site camera</option>
+            <option>Slow tracking shot along the riverbank</option>
+            <option>Alternating aerial and ground-level cinematic views</option>
+          </select>
+        </label>
+        <label>Construction details
+          <select id="details">
+            <option>Excavators, dump trucks, rebar, concrete pouring, drainage pipes</option>
+            <option>Excavators, concrete mixers, steel reinforcement, retaining wall</option>
+            <option>Drainage channels, concrete barriers, workers, heavy equipment</option>
+            <option>Sheet piles, concrete works, drainage outlets, landscaping</option>
+          </select>
+        </label>
+      </div>
+      <button id="generate">Generate 20-Second Build</button>
+    </section>
+
+    <section class="panel results">
+      <div class="results-head">
+        <div><h2>Your Google Flow Prompts</h2><p>Two connected scenes, exactly 10 seconds each.</p></div>
+        <span class="pill">20 SEC</span>
+      </div>
+      <div id="output" class="output">
+        <div class="empty">Your two-scene construction prompts will appear here. Choose your settings and tap Generate.</div>
+      </div>
+      <div class="actions">
+        <button class="secondary" id="copyAll" disabled>Copy All Prompts</button>
+        <button class="secondary" id="download" disabled>Download TXT</button>
+      </div>
+    </section>
+
+    <section class="note">
+      <strong>Important:</strong> This tool creates creative video prompts only. It is not an engineering plan, structural design, construction instruction, or substitute for qualified engineers and local permits.
+    </section>
+  </main>
+  <footer>AI Flood Control Builder · Made for creative video generation</footer>
+  <script src="script.js"></script>
+</body>
+</html>
